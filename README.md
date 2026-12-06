@@ -201,6 +201,8 @@ Creative intelligence sits at the intersection of computation, art, and artifici
 
 - **[K:BOT](https://kernel.chat)** — An open-source terminal AI agent with 37 specialist agents including creative, writing, design, and analysis capabilities. Features autonomous planning, learning from interactions, and multi-provider AI support. `TypeScript` [GitHub](https://github.com/isaacsight/kernel)
 
+- **[Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-product-launch-reveal/SKILL.md)** — Helps a Gemini CLI agent plan image and short-video jobs against the current [Giky API](https://gikyapi.com/) model catalog. For a product launch reveal, it returns a shot brief, compatible settings, and an estimated cost for review. `Markdown` `0 stars`
+
 ## Scientific Creative AI
 
 *AI systems that exhibit creative intelligence in scientific discovery, protein design, and mathematical reasoning.*

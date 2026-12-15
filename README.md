@@ -113,6 +113,8 @@ Creative intelligence sits at the intersection of computation, art, and artifici
 
 - **[Riffusion](https://github.com/riffusion/riffusion)** — A creative approach to music generation that produces music by generating spectrogram images with Stable Diffusion and converting them back to audio. An elegant demonstration of cross-modal generation. `Python`
 
+- **[Songdio](https://songdio.ai/)** — Hosted AI song creation with lyric drafting, own-voice covers, and music-video workflows. `Web`
+
 ## Live Coding
 
 *Environments for writing code that generates music or visuals in real time, often in performance settings.*
